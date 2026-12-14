@@ -11,7 +11,8 @@ entries/
 └── 2026/
     ├── 2026-12-09-visual-hierarchy.md
     ├── 2026-12-12-spacing-8pt-grid.md
-    └── 2026-12-13-color-contrast-wcag.md
+    ├── 2026-12-13-color-contrast-wcag.md
+    └── 2026-12-14-line-length-line-height.md
 ```
 
 File names follow the pattern `entries/YYYY/YYYY-MM-DD-topic.md`, so entries sort chronologically.
@@ -21,6 +22,7 @@ File names follow the pattern `entries/YYYY/YYYY-MM-DD-topic.md`, so entries sor
 - 2026-12-09 — [Visual hierarchy basics](entries/2026/2026-12-09-visual-hierarchy.md)
 - 2026-12-12 — [Spacing and the 8-point grid](entries/2026/2026-12-12-spacing-8pt-grid.md)
 - 2026-12-13 — [Color contrast and WCAG ratios](entries/2026/2026-12-13-color-contrast-wcag.md)
+- 2026-12-14 — [Readable line length and line height](entries/2026/2026-12-14-line-length-line-height.md)
 
 ## License
 

@@ -25,6 +25,7 @@ File names follow the pattern `entries/YYYY/YYYY-MM-DD-topic.md`, so entries sor
 - 2026-12-13 — [Color contrast and WCAG ratios](entries/2026/2026-12-13-color-contrast-wcag.md)
 - 2026-12-14 — [Readable line length and line height](entries/2026/2026-12-14-line-length-line-height.md)
 - 2026-12-15 — [Visible focus states for keyboard users](entries/2026/2026-12-15-focus-states.md)
+- 2026-12-16 — [Touch target sizes and Fitts's law](entries/2026/2026-12-16-touch-targets.md)
 
 ## License
 

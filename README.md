@@ -17,7 +17,8 @@ entries/
     ├── 2026-12-16-touch-targets.md
     ├── 2026-12-17-loading-states-skeletons.md
     ├── 2026-12-18-empty-states.md
-    └── 2026-12-19-form-error-messages.md
+    ├── 2026-12-19-form-error-messages.md
+    └── 2026-12-20-progressive-disclosure.md
 ```
 
 File names follow the pattern `entries/YYYY/YYYY-MM-DD-topic.md`, so entries sort chronologically.
@@ -33,6 +34,7 @@ File names follow the pattern `entries/YYYY/YYYY-MM-DD-topic.md`, so entries sor
 - 2026-12-17 — [Loading states and skeleton screens](entries/2026/2026-12-17-loading-states-skeletons.md)
 - 2026-12-18 — [Designing helpful empty states](entries/2026/2026-12-18-empty-states.md)
 - 2026-12-19 — [Writing clear form error messages](entries/2026/2026-12-19-form-error-messages.md)
+- 2026-12-20 — [Progressive disclosure: showing the right amount at the right time](entries/2026/2026-12-20-progressive-disclosure.md)
 
 ## License
 

@@ -39,6 +39,7 @@ File names follow the pattern `entries/YYYY/YYYY-MM-DD-topic.md`, so entries sor
 - 2026-12-20 — [Progressive disclosure: showing the right amount at the right time](entries/2026/2026-12-20-progressive-disclosure.md)
 - 2026-12-21 — [Hick's Law: fewer choices, faster decisions](entries/2026/2026-12-21-hicks-law.md)
 - 2026-12-23 — [Law of Proximity: grouping related elements with space](entries/2026/2026-12-23-law-of-proximity.md)
+- 2026-12-27 — [Fitts's Law: making important targets easy to hit](entries/2026/2026-12-27-fitts-law.md)
 
 ## License
 

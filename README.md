@@ -20,7 +20,9 @@ entries/
     ├── 2026-12-19-form-error-messages.md
     ├── 2026-12-20-progressive-disclosure.md
     ├── 2026-12-21-hicks-law.md
-    └── 2026-12-23-law-of-proximity.md
+    ├── 2026-12-23-law-of-proximity.md
+    ├── 2026-12-27-fitts-law.md
+    └── 2026-12-28-affordances-signifiers.md
 ```
 
 File names follow the pattern `entries/YYYY/YYYY-MM-DD-topic.md`, so entries sort chronologically.
@@ -40,6 +42,7 @@ File names follow the pattern `entries/YYYY/YYYY-MM-DD-topic.md`, so entries sor
 - 2026-12-21 — [Hick's Law: fewer choices, faster decisions](entries/2026/2026-12-21-hicks-law.md)
 - 2026-12-23 — [Law of Proximity: grouping related elements with space](entries/2026/2026-12-23-law-of-proximity.md)
 - 2026-12-27 — [Fitts's Law: making important targets easy to hit](entries/2026/2026-12-27-fitts-law.md)
+- 2026-12-28 — [Affordances and signifiers: making it obvious what can be clicked](entries/2026/2026-12-28-affordances-signifiers.md)
 
 ## License
 

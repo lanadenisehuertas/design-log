@@ -43,6 +43,7 @@ File names follow the pattern `entries/YYYY/YYYY-MM-DD-topic.md`, so entries sor
 - 2026-12-23 — [Law of Proximity: grouping related elements with space](entries/2026/2026-12-23-law-of-proximity.md)
 - 2026-12-27 — [Fitts's Law: making important targets easy to hit](entries/2026/2026-12-27-fitts-law.md)
 - 2026-12-28 — [Affordances and signifiers: making it obvious what can be clicked](entries/2026/2026-12-28-affordances-signifiers.md)
+- 2026-12-29 — [Jakob's Law: lean on patterns people already know](entries/2026/2026-12-29-jakobs-law.md)
 
 ## License
 

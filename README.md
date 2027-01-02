@@ -8,21 +8,24 @@ Each note is a single Markdown file stored by year:
 
 ```
 entries/
-└── 2026/
-    ├── 2026-12-09-visual-hierarchy.md
-    ├── 2026-12-12-spacing-8pt-grid.md
-    ├── 2026-12-13-color-contrast-wcag.md
-    ├── 2026-12-14-line-length-line-height.md
-    ├── 2026-12-15-focus-states.md
-    ├── 2026-12-16-touch-targets.md
-    ├── 2026-12-17-loading-states-skeletons.md
-    ├── 2026-12-18-empty-states.md
-    ├── 2026-12-19-form-error-messages.md
-    ├── 2026-12-20-progressive-disclosure.md
-    ├── 2026-12-21-hicks-law.md
-    ├── 2026-12-23-law-of-proximity.md
-    ├── 2026-12-27-fitts-law.md
-    └── 2026-12-28-affordances-signifiers.md
+├── 2026/
+│   ├── 2026-12-09-visual-hierarchy.md
+│   ├── 2026-12-12-spacing-8pt-grid.md
+│   ├── 2026-12-13-color-contrast-wcag.md
+│   ├── 2026-12-14-line-length-line-height.md
+│   ├── 2026-12-15-focus-states.md
+│   ├── 2026-12-16-touch-targets.md
+│   ├── 2026-12-17-loading-states-skeletons.md
+│   ├── 2026-12-18-empty-states.md
+│   ├── 2026-12-19-form-error-messages.md
+│   ├── 2026-12-20-progressive-disclosure.md
+│   ├── 2026-12-21-hicks-law.md
+│   ├── 2026-12-23-law-of-proximity.md
+│   ├── 2026-12-27-fitts-law.md
+│   ├── 2026-12-28-affordances-signifiers.md
+│   └── 2026-12-29-jakobs-law.md
+└── 2027/
+    └── 2027-01-01-reduced-motion.md
 ```
 
 File names follow the pattern `entries/YYYY/YYYY-MM-DD-topic.md`, so entries sort chronologically.
@@ -44,6 +47,7 @@ File names follow the pattern `entries/YYYY/YYYY-MM-DD-topic.md`, so entries sor
 - 2026-12-27 — [Fitts's Law: making important targets easy to hit](entries/2026/2026-12-27-fitts-law.md)
 - 2026-12-28 — [Affordances and signifiers: making it obvious what can be clicked](entries/2026/2026-12-28-affordances-signifiers.md)
 - 2026-12-29 — [Jakob's Law: lean on patterns people already know](entries/2026/2026-12-29-jakobs-law.md)
+- 2027-01-01 — [Reduced motion: animation that respects people's settings](entries/2027/2027-01-01-reduced-motion.md)
 
 ## License
 

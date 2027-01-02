@@ -25,7 +25,8 @@ entries/
 │   ├── 2026-12-28-affordances-signifiers.md
 │   └── 2026-12-29-jakobs-law.md
 └── 2027/
-    └── 2027-01-01-reduced-motion.md
+    ├── 2027-01-01-reduced-motion.md
+    └── 2027-01-02-layout-shift.md
 ```
 
 File names follow the pattern `entries/YYYY/YYYY-MM-DD-topic.md`, so entries sort chronologically.
@@ -48,6 +49,7 @@ File names follow the pattern `entries/YYYY/YYYY-MM-DD-topic.md`, so entries sor
 - 2026-12-28 — [Affordances and signifiers: making it obvious what can be clicked](entries/2026/2026-12-28-affordances-signifiers.md)
 - 2026-12-29 — [Jakob's Law: lean on patterns people already know](entries/2026/2026-12-29-jakobs-law.md)
 - 2027-01-01 — [Reduced motion: animation that respects people's settings](entries/2027/2027-01-01-reduced-motion.md)
+- 2027-01-02 — [Layout shift: keeping the page still while it loads](entries/2027/2027-01-02-layout-shift.md)
 
 ## License
 
